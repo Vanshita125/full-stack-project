@@ -111,18 +111,16 @@ Building this application presented several challenges that enhanced my problem-
 
 ## 🚀 Future Enhancements
 
-- Real-time messaging with Socket.IO.
-- Group chat functionality.
-- Online and offline user status.
-- Typing indicators.
-- Read receipts.
-- File and image sharing.
-- Voice and video calling.
-- Emoji reactions.
-- Chat search functionality.
-- Dark/Light theme support.
-- Push notifications.
-- Cloud deployment.
+Future Enhancements
+
+- Group chat functionality
+- Typing indicators
+- Read receipts
+- File and image sharing improvements
+- Voice and video calling
+- Emoji reactions
+- Chat search
+- Push notifications
 
 ---
 
